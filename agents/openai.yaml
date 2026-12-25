@@ -1,0 +1,4 @@
+interface:
+  display_name: "小小动画导演 v4.27.0"
+  short_description: "v4.27.0：相邻镜头景别交替；特写承担冲突或思考（微表情）；角色视点与反应传达互动"
+  default_prompt: "请用 $kids-fun-animation 看懂我的角色作品，先让我纠正你的理解，再帮它演一个有趣的故事。"

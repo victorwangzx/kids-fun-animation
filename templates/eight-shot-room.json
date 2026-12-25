@@ -1,0 +1,156 @@
+{
+  "id": "eight-shot-room-v1",
+  "spec": {
+    "width": 1080,
+    "height": 1440,
+    "duration": 28
+  },
+  "duration_range": [
+    24,
+    30
+  ],
+  "timings": {
+    "24": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "28": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      5,
+      4,
+      3
+    ],
+    "30": [
+      3,
+      3,
+      5,
+      3,
+      3,
+      6,
+      4,
+      3
+    ]
+  },
+  "room_wide_style": "isometric-cutaway-room",
+  "camera_profiles": {
+    "room_master": {
+      "projection": "ORTHO",
+      "azimuth_degrees": 45,
+      "elevation_degrees": 35.26438968,
+      "movement": "locked",
+      "framing": "room_and_character_complete"
+    },
+    "actor_near": {
+      "projection": "ORTHO",
+      "axis_side": "same_as_room_master",
+      "height": "character_expression_center",
+      "movement": "locked",
+      "framing": "expression_area_with_shoulders_or_existing_equivalent"
+    },
+    "action_medium": {
+      "projection": "ORTHO",
+      "axis_side": "same_as_room_master",
+      "height": "action_center",
+      "movement": "locked",
+      "framing": "acting_body_and_target_visible"
+    },
+    "detail": {
+      "projection": "ORTHO",
+      "axis_side": "same_as_room_master",
+      "height": "story_detail",
+      "movement": "locked",
+      "framing": "existing_part_or_prop_detail"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "establish",
+      "task": "交代角色、房间与眼前的小事",
+      "scale": "全景",
+      "camera_ref": "room_master"
+    },
+    {
+      "id": "s02",
+      "beat": "goal",
+      "task": "让观众看懂主角想做什么",
+      "scale": "近景",
+      "camera_ref": "actor_near"
+    },
+    {
+      "id": "s03",
+      "beat": "attempt",
+      "task": "主角做第一次尝试",
+      "scale": "中景",
+      "camera_ref": "action_medium"
+    },
+    {
+      "id": "s04",
+      "beat": "setback",
+      "task": "展示尝试遇到的小麻烦或意外",
+      "scale": "特写",
+      "camera_ref": "detail"
+    },
+    {
+      "id": "s05",
+      "beat": "discovery",
+      "task": "主角发现线索或自己的已有特点",
+      "scale": "近景",
+      "camera_ref": "actor_near"
+    },
+    {
+      "id": "s06",
+      "beat": "solution",
+      "task": "主角采取新的关键行动",
+      "scale": "中景",
+      "camera_ref": "action_medium"
+    },
+    {
+      "id": "s07",
+      "beat": "result",
+      "task": "让观众看清行动结果",
+      "scale": "中景",
+      "camera_ref": "action_medium"
+    },
+    {
+      "id": "s08",
+      "beat": "closure",
+      "task": "回到房间全景，呈现变化与一个轻巧收尾",
+      "scale": "全景",
+      "camera_ref": "room_master"
+    }
+  ],
+  "unit_advance": 7,
+  "revision": 3,
+  "default_layout": "story-led-v1",
+  "layouts": {
+    "story-led-v1": "显式策划信息揭示顺序与机位；不强制全景开场或首尾同机位",
+    "fixed-v1": "已批准旧项目保留原8槽景别与机位顺序"
+  },
+  "legacy_specs": {
+    "2": {
+      "width": 1080,
+      "height": 1080
+    },
+    "unversioned": [
+      {
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "width": 1920,
+        "height": 1920
+      }
+    ]
+  }
+}

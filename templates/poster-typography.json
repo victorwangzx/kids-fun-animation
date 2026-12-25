@@ -1,0 +1,33 @@
+{
+  "id": "cinema-no-backing-v1",
+  "scope": "new-kids-fun-animation-posters",
+  "base_width": 1080,
+  "backing_enabled": false,
+  "title": {
+    "family": "阿里妈妈数黑体",
+    "name_prefixes": [
+      "alimamashuheiti",
+      "阿里妈妈数黑体",
+      "数黑体"
+    ],
+    "suggested_base_font_size_px": 120,
+    "color_mode": "story-and-local-background-contrast",
+    "shadow_optional": true,
+    "synthetic_bold": false
+  },
+  "tagline": {
+    "family": "阿里巴巴普惠体",
+    "name_prefixes": [
+      "alibabapuhuiti",
+      "阿里巴巴普惠体"
+    ],
+    "uniform_size": true,
+    "allowed_colors": [
+      "#000000",
+      "#111111",
+      "#FFFFFF"
+    ],
+    "shadow_enabled": false,
+    "fixed_base_font_size_px": 60
+  }
+}
